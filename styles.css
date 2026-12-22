@@ -1,7 +1,7 @@
 /* Fonts and theme */
 @font-face {
   font-family: Alexandria;
-  src: url("assets/alexandria-ar.woff2") format("woff2");
+  src: url("alexandria-ar.woff2") format("woff2");
   font-weight: 300 900;
   font-display: swap;
   unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC;
@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: Alexandria;
-  src: url("assets/alexandria-latin.woff2") format("woff2");
+  src: url("alexandria-latin.woff2") format("woff2");
   font-weight: 300 900;
   font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F;
